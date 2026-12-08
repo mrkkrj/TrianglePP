@@ -28,7 +28,9 @@
 #endif
 
 #ifndef _WIN32
+#ifndef __EMSCRIPTEN__
 #define LINUX
+#endif /* !__EMSCRIPTEN__ */
 #undef CPU86
 #endif
 
